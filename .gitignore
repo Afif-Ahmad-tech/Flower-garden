@@ -1,0 +1,79 @@
+# =========================
+# Glowing Flower Field
+# .gitignore
+# =========================
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Node (if added later)
+node_modules/
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build / Output
+dist/
+build/
+out/
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Python (optional tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+
+# Keep project assets
+!index.html
+!style.css
+!script.js
+!README.md
+!LICENSE
